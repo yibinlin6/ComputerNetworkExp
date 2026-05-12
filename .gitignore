@@ -1,0 +1,24 @@
+# Python cache / virtual env
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Reports and course documents - do not upload
+*.doc
+*.docx
+*.pdf
+
+# Markdown reports / templates in this project
+实验报告.md
+*实验七报告模板*.md
+*指导书*.md
+
+# Local docs folder copies of course materials
+docs/
+
+# Local figures / screenshots
+figs/
